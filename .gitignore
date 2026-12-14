@@ -1,0 +1,15 @@
+# hasil kompilasi
+build/
+server
+*.o
+
+# data lokal (dibuat otomatis saat program dijalankan)
+data.json
+
+# library besar, diunduh lewat: make deps
+lib/
+
+# file editor / sistem
+.vscode/
+.idea/
+.DS_Store
